@@ -1,0 +1,8 @@
+{
+  "name": "odin-la-science-visuelle",
+  "private": true,
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve ."
+  }
+}
